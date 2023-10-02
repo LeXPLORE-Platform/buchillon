@@ -22,7 +22,7 @@ if len(sys.argv) == 1:
     files.sort()
     log.info("Reprocessing complete dataset from {}".format(directories["Level0"]))
 elif len(sys.argv) == 2:
-    files = copy_files(directories["Level0"], directories["raw"])
+    files = copy_files(directories["Level0"], directories["Raw"])
     log.info("Live processing {} files.".format(len(files)))
 else:
     raise ValueError("Incorrect arguments provided.")

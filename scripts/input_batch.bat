@@ -6,6 +6,6 @@
 SET pythonenv="C:\Users\Seatronic 1147\Documents\Data_Lexplore\git\venv39\Scripts\python"
 
 :: Python script
-SET script="C:\Users\Seatronic 1147\Documents\Data_Lexplore\git\idronaut-automatic-profiler\scripts\main.py"
-SET upload="C:\Users\Seatronic 1147\Documents\Data_Lexplore\git\idronaut-automatic-profiler\scripts\upload_remote_data.py"
+SET script="C:\Users\Seatronic 1147\Documents\Data_Lexplore\git\buchillon\scripts\main.py"
+SET upload="C:\Users\Seatronic 1147\Documents\Data_Lexplore\git\buchillon\scripts\upload_remote_data.py"
 
