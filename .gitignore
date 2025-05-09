@@ -339,7 +339,8 @@ tags
 .renku/cache
 
 # Logs
-
+logs/*
+!logs/.gitkeep
 scripts/logs/*
 !scripts/logs/.gitkeep
 

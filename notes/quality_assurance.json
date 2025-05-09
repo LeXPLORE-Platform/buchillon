@@ -1,7 +1,6 @@
 {
   "time": {"simple": {"numeric": "True", "bounds": [1451602800, "now"]}, "advanced": {}},
-  "wt35": {"simple": {"numeric": "True", "bounds": [-5, 40]}, "advanced": {}},
-  "wt1": {"simple": {"numeric": "True", "bounds": [-5, 40]}, "advanced": {}},
+  "wt1": {"simple": {"numeric": "True", "bounds": [5, 40]}, "advanced": {}},
   "at10": {"simple": {"numeric": "True", "bounds": [-20, 45]}, "advanced": {}},
   "at7": {"simple": {"numeric": "True", "bounds": [-20, 45]}, "advanced": {}},
   "sw": {"simple": {"numeric": "True", "bounds": [0, 1000]}, "advanced": {}},
