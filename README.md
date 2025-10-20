@@ -13,15 +13,11 @@ Every 10 minutes it measures wind speed, wind direction, amount of rainfal, temp
 
 - Clone the repository to your local machine using the command: 
 
- `git clone https://renkulab.io/gitlab/aphys_data/buchillon-field-station.git`
+ `git clone https://github.com/LeXPLORE-Platform/buchillon.git`
  
- Note that the repository will be copied to your current working directory.
+ - Use conda and install the requirements with:
 
-- Use Python 3 and install the requirements with:
-
- `pip install -r requirements.txt`
-
- The python version can be checked by running the command `python --version`. In case python is not installed or only an older version of it, it is recommend to install python through the anaconda distribution which can be downloaded [here](https://www.anaconda.com/products/individual). 
+ `conda env create -f environment.yml`
 
 ## Usage
 
